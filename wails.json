@@ -1,0 +1,22 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "PrintReactor",
+  "outputfilename": "PrintReactor",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm run build",
+  "frontend:dev:watcher": "pnpm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "wailsjsdir": "./frontend/src/lib",
+  "assetdir": "frontend/build",
+  "author": {
+    "name": "Cheikh Hachem",
+    "email": "hachem@hachem.pro"
+  },
+  "info": {
+    "companyName": "Cheikh Hachem",
+    "productName": "PrintReactor",
+    "productVersion": "1.0.0-beta.1",
+    "copyright": "Copyright (C) 2026 Cheikh Hachem - Licensed under AGPL v3",
+    "comments": "Modern cross-platform document printing solution"
+  }
+}

@@ -1,0 +1,30 @@
+# Build outputs
+build/bin/
+*.exe
+*.exe~
+PrintReactor
+
+# Dependencies
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Development
+.vscode/
+.idea/
+*.log
+.DS_Store
+
+
+# Testing
+testing/
+
+# Temporary files
+*.tmp
+*.temp
+
+
+# Config (user-specific)
+*.local
+.env
+
